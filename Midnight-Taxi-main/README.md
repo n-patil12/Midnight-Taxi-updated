@@ -1,6 +1,6 @@
 # Midnight Taxi
 
-~~ update: "initial commit is the message, however, original repo was private, just recopied to be public"
+~~ update: "initial commit" is current message, however, original repo was private, just recopied to be public
 _______________________________________________________________________________________________________________
 
 Overview: **Midnight Taxi** is a single-player 3D narrative judgment game. The player assumes the role of a taxi driver working the night shift in a haunted city, where survival depends on keen observation and moral decision-making.
