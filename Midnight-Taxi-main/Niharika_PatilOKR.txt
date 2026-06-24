@@ -1,0 +1,5 @@
+Schedule & Deliverables:
+
+- Create a custom set of NPC characters for the prototype, including creating a main character for the player --> Tuesday @ 11:59pm (estimate: 2-4 hours)
+- Install and test Convai integration within the project --> Wednesday @ 5pm (estimate: 4-6 hours)
+- Implement basic NPC movement (walking up/down the block) on test street scene --> Tuesday @ 11:59pm (estimate: 2 hours)

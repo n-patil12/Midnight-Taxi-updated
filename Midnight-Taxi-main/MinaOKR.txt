@@ -1,0 +1,7 @@
+HELLO!!!!!
+
+Here are my deliverables for the week (3/16)
+- Finalize the city plan + create and design the 12 landmarks that will be used by the player (3-4 hours) due by Wednesday 5 pm. 
+- Complete the Design Document + add the level design including polished version as well (2-3 hours) due by Wednesday 5 pm. 
+- Finalize and add the final taxi design, consider scrapping the inside taxi view (I cannot find one T-T) and see how to works with the preset car controls (1-2 hours) due by Wednesday 5 pm. 
+- If have time, work on ambiant effects for around the city (1-1.5 hours) due Wednesday 5 pm. 

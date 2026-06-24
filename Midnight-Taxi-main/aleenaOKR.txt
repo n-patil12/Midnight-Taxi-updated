@@ -1,0 +1,4 @@
+Schedule and deliverable:
+    - design UI and implement simple version into code by wednesday 5pm (2-3 hours)
+    - implement decsion system --- accept or reject the character by wednesday 5pm (3-4 hours)
+    
